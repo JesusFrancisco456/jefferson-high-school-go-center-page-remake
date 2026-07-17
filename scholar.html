@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Scholarships - Jefferson Highschool Go Center</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topnav">
+    <a href="index.html">Jefferson High School Go Center</a>
+</div>
+
+<div>
+    <img src="sideM1.jpg" alt="Toggle Menu" class="menu-bttn" onclick="toggleNav()" title="Menu">
+    <div id="sideMenu" class="sidenav">
+     <a href="team.html"><img src="Survivors.jpg" alt="Survivors" title="Team StarFox"></a>
+        <a href="scholar.html"><img src="Schlr.jpg" alt="Scholarships" title=" Scholarships"></a>
+        <a href="university.html"><img src="Collg.jpg" alt="Colleges" title="College/Universities"></a>
+        <a href="ApplyTexas.html"><img src="AppTx.jpg" alt="Apply Texas" title=" ApplyTexas"></a>
+        <a href="Dual Credit.html"><img src="EPCCM.jpg" alt="EPCC Menu" title="Dual Credit"></a>
+        <a href="Resources.html"><img src="Resc.jpg" alt="Resources" title="Resources"></a>
+    </div>
+</div>
+
+<div class="container container-black">
+<div class="overlay-text">
+    <h1><em><b>SCHOLARSHIPS</b></em></h1>
+     <h2><b>Here, you will be able to find all the current and upcoming scholarships of the 2026-27 school year!</b></h2>
+    </div>
+</div>
+
+<div class="mission-container essay-container wide-accordion-container">
+    <h3>ESSAY PROMPT</h3>
+        <p><u>These essay Prompts are usually the ones that we have seen the most out of the 
+    scholarships that we have helped our students! Please Try and do an essay for each of these 
+    prompts, Keep it 500 Words max at Times New Roman Font 12pt. Bring your essay to the Go 
+    Center RM 315A and we will Edit and Revise it!!</u></p>
+    <p>Provide list of honors, awards and school activities past and current.</p>
+    
+    <p>Please write an essay that addresses your degree.major, educational goals, future career 
+    plans and why you feel you deserve a scholarship.</p>
+    <p>Be sure to include information about your extracurricular/volunteer activities, leadership 
+    skills, your motivation to succeed, and any other experience that has helped shape the 
+    person you are today.</p>
+</div>
+
+<div class="mission-container">
+    <h4> SCHOLARSHIP RESOURCES</h4>
+<button class="image-accordion-btn">
+    <img src="FAFSAWebP.webp" alt="FAFSA Appl">
+</button>
+<div class="accordion-content">
+    <p>Detailed information about FAFSA goes here. You can add your apply links, deadlines, and requirements inside this box.</p>
+    <p><a href="https://studentaid.gov/" target="_blank">Click here to apply for FAFSA</a></p>
+</div>
+
+<button class="image-accordion-btn">
+    <img src="Quest.jpg" alt="QuestBridge Appl">
+</button>
+<div class="accordion-content">
+        <p>QuestBridge</p>
+        <p><a href="https://www.questbridge.org/" target="_blank">Visit the QuestBridge website to learn more</a></p>
+</div>
+<button class="image-accordion-btn">
+    <img src="ScholarshipsLogo.jpg" alt="Scholarships Logo">
+</button>
+<div class="accordion-content">
+    <p>Scholarships</p>
+    <p><a href="https://www.scholarships.com/" target="_blank">Click here to search Scholarships.com</a></p>
+</div>
+<button class="image-accordion-btn">
+    <img src="Talas.png" alt="Talas Logo">
+</button>
+<div class="accordion-content">
+    <p>Talas scholarship</p>
+    <p><a href="https://www.talasedu.org/" target="_blank">Visit the TALAS website for details</a></p>
+</div>
+<button class="image-accordion-btn">
+    <img src="Terry.jpg" alt="Terry Logo">
+</button>
+<div class="accordion-content">
+    <p>Terry scholarship</p>
+    <p><a href="https://terryfoundation.org/" target="_blank">Click here to learn about the Terry Scholarship</a></p>
+</div>
+<button class="image-accordion-btn">
+    <img src="EPISDFnd.png" alt="EPISDFND Logo">
+</button>
+<div class="accordion-content">
+    <p>EPISD</p>
+    <p><a href="https://www.episd.org/" target="_blank">Apply for EPISD Foundation Scholarships here</a></p>
+</div>
+</div>
+
+
+
+<script>
+    function toggleNav(){
+        const nav = document.getElementById("sideMenu");
+        if(nav.style.width === "150px") {
+            nav.style.width = "0";
+        } else {
+            nav.style.width = "150px";
+        }
+    }
+    const accordions = document.querySelectorAll(".accordion-btn, .image-accordion-btn");
+    for (let i = 0; i < accordions.length; i++) {
+    accordions[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        const panel = this.nextElementSibling;
+        if (panel.style.maxHeight) {
+                panel.style.maxHeight = null;
+            } else {
+                panel.style.maxHeight = panel.scrollHeight + "px";
+            }
+        });
+    }
+
+</script>
+</body>
+</html>

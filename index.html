@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title> Jefferson Highschool Go Center </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topnav">
+    <a class="active" href="#JeffersonHS GC">Jefferson High School Go Center</a>
+    </div>
+
+ <div>
+    <img src="sideM1.jpg" alt="Toggle Menu" class="menu-bttn" onclick="toggleNav()" title="Menu">
+<div id="sideMenu" class="sidenav">
+        <a href="team.html"><img src="Survivors.jpg" alt="Survivors" title="Team StarFox"></a>
+        <a href="scholar.html"><img src="Schlr.jpg" alt="Scholarships" title=" Scholarships"></a>
+        <a href="university.html"><img src="Collg.jpg" alt="Colleges" title="College/Universities"></a>
+        <a href="ApplyTexas.html"><img src="AppTx.jpg" alt="Apply Texas" title=" ApplyTexas"></a>
+        <a href="Dual Credit.html"><img src="EPCCM.jpg" alt="EPCC Menu" title="Dual Credit"></a>
+        <a href="Resources.html"><img src="Resc.jpg" alt="Resources" title="Resources"></a>
+    </div>
+    </div>
+
+<div class="container">
+
+<div class="slides-slideshow" id="slideTrack">
+        <img src="https://cmsv2-assets.apptegy.net/uploads/21666/file/3418988/1ed554f2-7fe3-4a0a-821e-0710afdb9ebe.jpeg" alt="Jefferson High School Campus">
+        <img src="img2.jpg" alt="Mascots and Pep Rally">
+        <img src="img3.jpg" alt="Cheerleaders Performance">
+        <img src="img4.jpg" alt="School Brick Exterior">
+    </div>
+
+<div class="overlay-text">
+    <h1> <em>JEFFERSON HIGH SCHOOL</em> </h1>
+    <h2> <em>GO CENTER</em> </h2>
+    </div>
+    </div>
+
+<div class="mission-container">
+    <h3> OUR GOAL</h3>
+    <img src="Fox.png" alt="Fox Logo" width="250" style="margin-bottom: 1px;" title="Jefferson Fox Logo">
+    <p>The Educational Talent Search Program is dedicated to creating, promoting and supporting a college-bound culture in the south-side El Paso community. Here at the Jefferson Go Center we offer services such as: TSI Preparation Workshops, College Readiness, Apply Texas Service, Universities Presentations, Advising, Summer Dual Credit, FAFSA Application, and Tutoring.</p>
+    <p>If you want to ask us a question via online, we can help you out by asking your question through <a href="https://forms.office.com/r/wRdKqTQTZV" target="_blank">here!</a> We check for questions on a daily basis and we ensure to get back to you as soon as possible through the email that you provide!</p>
+        <p>You can also Visit us at the JHS Go Center - Located at the Jefferson High School Library!</p>
+  
+<h4> UNIVERSITIES AND RESOURCES </h4>
+ <ul class="icon-grid">
+    <li>
+        <a href="https://www.utep.edu/enrollment-management/ets/" target="_blank">
+            <img src="ETS Logo.png" alt="ETS Logo" width="150" class="hover-icon ETS-img" title="ETS Official Site">
+        </a>
+        <a href="https://www.utep.edu/" target="_blank">
+            <img src="UTEP logo.png" alt="UTEP Logo" width="150" class="hover-icon UTEP-img" title="UTEP Offical Site">
+        </a>
+    </li>
+    <li>
+        <a href="https://www.epcc.edu/" target="_blank">
+            <img src="EPCC logo.png" alt="EPCC Official Logo" width="150" class="hover-icon EPCC-img" title="EPCC Official Site">
+        </a>
+    </li>
+    <li>
+        <a href="https://www.episd.org/jefferson" target="_blank">
+        <img src="JHS logo.png" alt="JHS Official Logo" width="150" class="hover-icon JHS-img" title="Jefferson High School Official Site">
+        </a>
+    </li>
+    <li>
+        <a href="https://www.episd.org/" target="_blank">
+        <img src="EPISD Logo.png" alt="EPISD Official Logo" width="150" class="hover-icon EPISD-img" title="EPISD Official Site">
+        </a>
+    </li>
+    <li>
+        <a href="https://www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/talent-search-program-84044" target="_blank">
+        <img src="DeptED Logo.png" alt="DEPT ED Logo" width="150" class="hover-icon DEPT-img" title="Department of Education Official Site">
+        </a>
+    </li>
+</ul>
+ <h5> NEWSLETTER</h5> 
+    <p> A possible newsletter (Idk :/)</p>
+
+<h6> GALLERY/MEDIA</h6>
+        <p> This is what the Jefferson Go Center is capable of! Helping Students in succeeding in their lifes!</p>
+<div class="css-slider-container">
+    <div class="slider-nav">
+        <a href="#slide-1">1</a>
+        <a href="#slide-2">2</a>
+        <a href="#slide-3">3</a>
+</div>
+    <div class="slides">
+                
+     <div id="slide-1" class="slide">
+        <img src="Media1.jpg" alt="Go Center Act1">
+</div>
+                
+    <div id="slide-2" class="slide">
+        <img src="Media2.jpg" alt="Go Center Act2">
+</div>
+                
+    <div id="slide-3" class="slide">
+        <img src="Media3.jpg" alt="Go Center Act3">
+</div>
+    </div>
+    </div>
+</div>
+
+<footer class="bottom-bar">
+        <a href="https://www.instagram.com/etsjhsgocenter/" target="_blank" class="footer-link">
+        <img src="IG Logo.png" alt="Instagram">
+        <span>Follow Us!</span>
+        </a>
+
+        <a href="mailto:your-email@episd.org" class="footer-link">
+        <img src="Gmail Logo.png" alt="Gmail">
+        <span>Email Us!</span>
+    </a>
+    </footer>
+
+<script>
+    const track = document.getElementById('slideTrack');
+    let currentIndex = 0;
+    const  totalSlides = 4;
+    function moveToNextSlide(){
+        currentIndex = (currentIndex + 1) % totalSlides;
+       const moveAmount = currentIndex * -100;
+        track.style.transform = `translateX(${moveAmount}%)`;
+    }
+    setInterval(moveToNextSlide, 7000);
+    function toggleNav(){
+        const nav = document.getElementById("sideMenu");
+        if(nav.style.width === "150px") {
+            nav.style.width = "0";
+        } else {
+            nav.style.width = "150px";
+        }
+    }
+
+</script>
+</body>
+
+</html>

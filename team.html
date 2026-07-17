@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Our Team - Jefferson Highschool Go Center</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topnav">
+    <a href="index.html">Jefferson High School Go Center</a>
+</div>
+
+<div>
+    <img src="sideM1.jpg" alt="Toggle Menu" class="menu-bttn" onclick="toggleNav()" title="Menu">
+    <div id="sideMenu" class="sidenav">
+    <a href="team.html"><img src="Survivors.jpg" alt="Survivors" title="Team StarFox"></a>
+        <a href="scholar.html"><img src="Schlr.jpg" alt="Scholarships" title=" Scholarships"></a>
+        <a href="university.html"><img src="Collg.jpg" alt="Colleges" title="College/Universities"></a>
+        <a href="ApplyTexas.html"><img src="AppTx.jpg" alt="Apply Texas" title=" ApplyTexas"></a>
+        <a href="Dual Credit.html"><img src="EPCCM.jpg" alt="EPCC Menu" title="Dual Credit"></a>
+        <a href="Resources.html"><img src="Resc.jpg" alt="Resources" title="Resources"></a>
+    </div>
+</div>
+
+<div class="container">
+    <img src="TeamImg.jpg" alt="ETSJHSTEAM">
+
+<div class="overlay-text">
+    <h1><em>MEET OUR TEAM</em></h1>
+    </div>
+</div>
+
+<div class="mission-container team-container">
+
+<div class="team-grid">
+
+    <div class="team-card" onclick="openModal('Jesse Hernandez', 'Director', 'About Me Here..', 'JessImg.png')">
+        <img src="JessImg.png" alt="Director">
+        <div class="character-name">Jesse Hernandez</div>
+    </div>
+
+    <div class="team-card" onclick="openModal('Jesus Cabreales', 'ETS Lead Coordinator', 'About Me Here.','JesusImg.png')">
+        <img src="JesusImg.png" alt="ETS Lead">
+        <div class="character-name">Jesus Cabreales</div>
+</div>
+        
+    <div class="team-card" onclick="openModal('Evan Lopez', 'Research Technician', 'About Me Here.', 'EveImg.png')">
+        <img src="EveImg.png" alt="Tech">
+        <div class="character-name">Evan Lopez</div>
+        </div>
+
+    <div class="team-card" onclick="openModal('Genesis Macias', 'Be Bold, Be Confident!', 'About Me Here', 'GenImg.jpg')">
+        <img src="GenImg.jpg" alt="LeadUG">
+        <div class="character-name">Genesis Macias</div>
+        </div>
+    <div class="team-card" onclick="openModal('Leticia Bernal', 'Quote Here', 'About Me Here', 'LetyImg.jpg')">
+        <img src="LetyImg.jpg" alt="UGMentor">
+        <div class="character-name">Leticia Bernal</div>
+        </div>
+    <div class="team-card" onclick="openModal('Christina Cano', 'Quote Here', 'About Me Here', 'ChrisImg.jpg')">
+        <img src="ChrisImg.jpg" alt="UGMentor">
+        <div class="character-name">Christina Cano</div>
+        </div>
+    <div class="team-card" onclick="openModal('Eduardo Ramirez', 'Quote Here', 'About Me Here', 'EddImg.jpg')">
+        <img src="EddImg.jpg" alt="UGMentor">
+        <div class="character-name">Eduardo Ramirez</div>
+        </div>
+</div>
+</div>
+</div>
+
+<div id="characterModal" class="modal-overlay">
+    <div class="modal-window">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <div class="modal-left">
+    <h4 class="modal-header">ABOUT ME</h4>
+    <h1 id="modalTitle" class="character-title">STAFF PROFILE</h1>
+    <p id="modalInformation" class="character-Information">Detailed team information goes here.</p>
+</div>
+<div class="modal-right">
+    <div class="modal-portrait-box">
+    <img id="modalImg" src="2011x.png" alt="Portrait">
+    <div id="modalName" class="portrait-name">Staff Name</div>
+</div>
+</div>
+    </div>
+</div>
+
+<script>
+    function toggleNav(){
+        const nav = document.getElementById("sideMenu");
+        if(nav.style.width === "150px") {
+            nav.style.width = "0";
+        } else {
+            nav.style.width = "150px";
+        }
+    }
+    const modal = document.getElementById("characterModal");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalInformation = document.getElementById("modalInformation");
+    const modalImg = document.getElementById("modalImg");
+    const modalName = document.getElementById("modalName");
+
+    function openModal(name, role, information, imgSrc) {
+        modalTitle.innerText = role;
+        modalName.innerText = name;
+        modalInformation.innerText = information;
+        modalImg.src = imgSrc;
+        modal.classList.add("show");
+    }
+    function closeModal() {
+       modal.classList.remove("show");
+    }
+    window.onclick = function(event) {
+        if (event.target == modal) {
+           modal.classList.remove("show");
+        }
+    }
+</script>
+</body>
+</html>

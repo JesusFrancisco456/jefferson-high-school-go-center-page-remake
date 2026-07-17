@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Resources - Jefferson Highschool Go Center</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topnav">
+    <a href="index.html">Jefferson High School Go Center</a>
+</div>
+
+<div>
+    <img src="sideM1.jpg" alt="Toggle Menu" class="menu-bttn" onclick="toggleNav()" title="Menu">
+    <div id="sideMenu" class="sidenav">
+   <a href="team.html"><img src="Survivors.jpg" alt="Survivors" title="Team StarFox"></a>
+        <a href="scholar.html"><img src="Schlr.jpg" alt="Scholarships" title=" Scholarships"></a>
+        <a href="university.html"><img src="Collg.jpg" alt="Colleges" title="College/Universities"></a>
+        <a href="ApplyTexas.html"><img src="AppTx.jpg" alt="Apply Texas" title=" ApplyTexas"></a>
+        <a href="Dual Credit.html"><img src="EPCCM.jpg" alt="EPCC Menu" title="Dual Credit"></a>
+        <a href="Resources.html"><img src="Resc.jpg" alt="Resources" title="Resources"></a>
+    </div>
+</div>
+
+<div class="container container-black">
+    <img src="world.png" alt="World...">
+    <div class="overlay-text">
+    <h1><em><b>RESOURCES</b></em></h1>
+     <h2><b>Here you can find all the resources and point of contacts to Accuplacer, TSIA2, College Board, and any external college readiness resources</b></h2>
+    </div>
+</div>
+
+<div class="mission-container essay-container wide-accordion-container">
+    <ul class="resources-icon-grid">
+        <li>
+            <button class="image-accordion-btn">
+            <img src="TSIA2.webp" alt="TSIA2 Logo" width="150" class="hover-icon TSIA2-webp" title="TSIA 2 ">
+            </button>
+            <div class="accordion-content">
+                <p>Free Practice Test - <a href="https://accuplacer.collegeboard.org/students/free-tsia2-pre-assessment-and-practice-resources" target="_blank">Access TSIA2 Practice Resources</a></p>
+    
+                <p>TSU Practice Test - <a href="https://www.tsu.edu/admissions/testing-center/tsi-assessment/student-information-brochure" target="_blank">View TSU Information Brochure</a></p>
+    
+                <p>TEA Test Prep for TSIA2 - <a href="https://tea.texas.gov/academics/college-career-and-military-prep/the-tsia-texas-success-initiative-assessment" target="_blank">Visit TEA Success Initiative Assessment</a></p>
+            </div>
+    </li>
+        <li>
+             <button class="image-accordion-btn">
+            <img src="CollegeB.jpg" alt="CollegeBoard Logo" width="150" class="hover-icon CollegeB-jpg" title="College Board Offical Site">
+            </button>
+            <div class="accordion-content">
+                <p>Main Website - <a href="https://www.collegeboard.org" target="_blank">Visit College Board Official Site</a></p>
+    
+                <p>View your AP Scores - <a href="https://apstudents.collegeboard.org/view-scores" target="_blank">Check AP Scores</a></p>
+    
+                <p>View your SAT Scores - <a href="https://studentscores.collegeboard.org/home" target="_blank">Check SAT Scores</a></p>
+            </div>
+    </li>
+        <li>
+             <button class="image-accordion-btn">
+            <img src="Accuplacer.png" alt="Accuplacer Official Logo" width="150" class="hover-icon Accuplacer-img" title="Accuplacer Official Site">
+            </button>
+            <div class="accordion-content">
+                <p>Main Website - <a href="https://accuplacer.collegeboard.org" target="_blank">Visit Accuplacer Official Site</a></p>
+    
+                <p>Additional Resources - <a href="https://accuplacer.collegeboard.org/students/tsia2-additional-resources" target="_blank">Check TSIA2 Additional Resources</a></p>
+            </div>
+    </li>
+    </ul>
+</div>
+
+<script>
+    function toggleNav(){
+        const nav = document.getElementById("sideMenu");
+        if(nav.style.width === "150px") {
+            nav.style.width = "0";
+        } else {
+            nav.style.width = "150px";
+        }
+    }
+    const accordions = document.querySelectorAll(".accordion-btn, .image-accordion-btn");
+    for (let i = 0; i < accordions.length; i++) {
+    accordions[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        const panel = this.nextElementSibling;
+        if (panel.style.maxHeight) {
+                panel.style.maxHeight = null;
+            } else {
+                panel.style.maxHeight = panel.scrollHeight + "px";
+            }
+        });
+    }
+
+
+</script>
+</body>
+</html>
